@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1796399187 source:c:\facultate\lab10bioinfo\lab10\main.cpp
+	<iostream>
+	<string>
+	<cmath>
+
